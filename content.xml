@@ -1,0 +1,882 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>universal</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260520165141IZ99XH</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260520165141GN4H8K</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>LA FINANCIACIÓN AJENA EN NUESTRO PORYECTO EMPRESARIAL</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>José María Cristóbal Gómez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto basado en aprendizaje basado en problemas, estructurado en varias tareas a realizar, vinculadas a diferentes resultados de aprendizaje y criterios de evaluación para el módulo de Gestión financiera del Título de Grado Superior en Administración y Finanzas.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>universal</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779288664788</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpe6eqpc-8d90tfuik</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y descripción del proyecto.</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpe6eqpc-8d90tfuik</odePageId>
+      <odeBlockId>block-1779176425449-825rd4jgh</odeBlockId>
+      <blockName>INFORMACIÓN GENERAL DEL PROYECTO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpe6eqpc-8d90tfuik</odePageId>
+          <odeBlockId>block-1779176425449-825rd4jgh</odeBlockId>
+          <odeIdeviceId>idevice-1779176425448-c3r77tw9l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración:">Duración:</span></dt><dd>12:00</dd></div><div class="inline"><dt><span title="Agrupamiento:">Agrupamiento:</span></dt><dd>Grupos de trabajo de entre 4 o 5 alumnos (20 alumnos en total)</dd></div></dl><p style="text-align: justify;"><strong>1. Centro de interés o temática.</strong><br />El estudio de los aspectos importantes a la hora de valorar las diferentes alternativas de financiación ajenas a las que se puede acceder para llevar a cabo nuestro proyecto empresarial y cómo se refleja en el presupuesto de tesorería anual de la empresa.</p>
+<p style="text-align: justify;"><br /><strong>2. Nivel al que va dirigido.</strong><br />Alumnos de 2º de Grado Superior en Administración y Finanzas de Formación Profesional, en la modalidad presencial.</p>
+<p style="text-align: justify;"><br /><strong>3. Temporalización.</strong><br />Se dedicarán 12 horas al estudio de este proyecto, repartidas en sesiones presenciales de 2 y 1 horas, con un total de 5 horas semanales.</p>
+<p style="text-align: justify;"><br /><strong>4. Módulo de estudio.</strong><br />Gestión financiera.</p>
+<p style="text-align: justify;"><br /><strong>5. Idioma.</strong><br />Castellano.</p>
+<p style="text-align: justify;"><br /><strong>6. Pretensión.</strong><br />Con este proyecto se pretende que el alumno adquiera una visión globalizada de la vinculación entre la inversión y la financiación empresarial, en primer lugar.</p>
+<p style="text-align: justify;">A partir de ahí, deberán definir las inversiones a realizar en su proyecto empresarial y la financiación requerida para ello, sobre lo cual deberán tener en cuenta los criterios estudiados.</p>
+<p style="text-align: justify;">Por último, todo ello se reflejará en el presupuesto de tesorería anual en el que podrán apreciar la importancia de una buena decisión en la financiación empresarial de cara a evitar los desfases en la tesorería de la empresa, todo ello utilizando las herramientas digitales como hojas de cálculo y la nube facilitada por Google Drive para trabajar colaborativamente en grupos de 4 o 5 alumnos.</p>
+<p style="text-align: justify;"><br /><strong>7. Justificación.</strong><br />Se hace necesario que el alumnado asimile la necesidad de que haya un equilibrio correcto entre las inversiones y la financiación empresarial, y sobre esta financiación saber elegir la más idónea según la realidad económico y financiera de la empresa, según los criterios objetivos propuestos.</p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779176425448-c3r77tw9l","textInfoDurationInput":"12:00","textInfoDurationTextInput":"Duración:","textInfoParticipantsInput":"Grupos de trabajo de entre 4 o 5 alumnos (20 alumnos en total)","textInfoParticipantsTextInput":"Agrupamiento:","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración:\">Duración:</span></dt><dd>12:00</dd></div><div class=\"inline\"><dt><span title=\"Agrupamiento:\">Agrupamiento:</span></dt><dd>Grupos de trabajo de entre 4 o 5 alumnos (20 alumnos en total)</dd></div></dl><p style=\"text-align: justify;\"><strong>1. Centro de interés o temática.</strong><br />El estudio de los aspectos importantes a la hora de valorar las diferentes alternativas de financiación ajenas a las que se puede acceder para llevar a cabo nuestro proyecto empresarial y cómo se refleja en el presupuesto de tesorería anual de la empresa.</p>\n<p style=\"text-align: justify;\"><br /><strong>2. Nivel al que va dirigido.</strong><br />Alumnos de 2º de Grado Superior en Administración y Finanzas de Formación Profesional, en la modalidad presencial.</p>\n<p style=\"text-align: justify;\"><br /><strong>3. Temporalización.</strong><br />Se dedicarán 12 horas al estudio de este proyecto, repartidas en sesiones presenciales de 2 y 1 horas, con un total de 5 horas semanales.</p>\n<p style=\"text-align: justify;\"><br /><strong>4. Módulo de estudio.</strong><br />Gestión financiera.</p>\n<p style=\"text-align: justify;\"><br /><strong>5. Idioma.</strong><br />Castellano.</p>\n<p style=\"text-align: justify;\"><br /><strong>6. Pretensión.</strong><br />Con este proyecto se pretende que el alumno adquiera una visión globalizada de la vinculación entre la inversión y la financiación empresarial, en primer lugar.</p>\n<p style=\"text-align: justify;\">A partir de ahí, deberán definir las inversiones a realizar en su proyecto empresarial y la financiación requerida para ello, sobre lo cual deberán tener en cuenta los criterios estudiados.</p>\n<p style=\"text-align: justify;\">Por último, todo ello se reflejará en el presupuesto de tesorería anual en el que podrán apreciar la importancia de una buena decisión en la financiación empresarial de cara a evitar los desfases en la tesorería de la empresa, todo ello utilizando las herramientas digitales como hojas de cálculo y la nube facilitada por Google Drive para trabajar colaborativamente en grupos de 4 o 5 alumnos.</p>\n<p style=\"text-align: justify;\"><br /><strong>7. Justificación.</strong><br />Se hace necesario que el alumnado asimile la necesidad de que haya un equilibrio correcto entre las inversiones y la financiación empresarial, y sobre esta financiación saber elegir la más idónea según la realidad económico y financiera de la empresa, según los criterios objetivos propuestos.</p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpe6eqpk-84npp7dsi</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos personales y garantía de derechos digitales.</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantía de derechos digitales.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantía de derechos digitales.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpe6eqpk-84npp7dsi</odePageId>
+      <odeBlockId>block-1779177645039-4ugi8qly4</odeBlockId>
+      <blockName>INFOGRAFÍA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpe6eqpk-84npp7dsi</odePageId>
+          <odeBlockId>block-1779177645039-4ugi8qly4</odeBlockId>
+          <odeIdeviceId>idevice-1779177645038-qm1qepgpb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Como sabéis, es <strong>obligatorio</strong> respetar la titularidad de los derechos de autor, conforme a los niveles de exigencia determinados para cada uno de los contenidos, por lo que es necesario conocer estos niveles de uso que permiten ser respetuosos con dichos derechos en el tratamiento de estos contenidos.</p>
+<p style="text-align: justify;">Así, igualmente, es necesario saber que las fuentes información no son siempre seguras ni fiables, por lo que hay que asegurarse que lo son, tanto por seguridad, como por rigurosidad de la información.</p>
+<p style="text-align: justify;">Por ello facilito esta <a href="https://canva.link/proteccion-de-datos-y-derechos-digitales" title="Infografía">infografía</a> que resume aspectos importantes a tener en cuenta.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779177645038-qm1qepgpb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Como sabéis, es <strong>obligatorio</strong> respetar la titularidad de los derechos de autor, conforme a los niveles de exigencia determinados para cada uno de los contenidos, por lo que es necesario conocer estos niveles de uso que permiten ser respetuosos con dichos derechos en el tratamiento de estos contenidos.</p>\n<p style=\"text-align: justify;\">Así, igualmente, es necesario saber que las fuentes información no son siempre seguras ni fiables, por lo que hay que asegurarse que lo son, tanto por seguridad, como por rigurosidad de la información.</p>\n<p style=\"text-align: justify;\">Por ello facilito esta <a href=\"https://canva.link/proteccion-de-datos-y-derechos-digitales\" title=\"Infografía\">infografía</a> que resume aspectos importantes a tener en cuenta.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpe6eqpk-dxije7n7u</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del producto final.</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpe6eqpk-dxije7n7u</odePageId>
+      <odeBlockId>block-1779181059497-2bfgymtm1</odeBlockId>
+      <blockName>DESCRIPCIÓN</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpe6eqpk-dxije7n7u</odePageId>
+          <odeBlockId>block-1779181059497-2bfgymtm1</odeBlockId>
+          <odeIdeviceId>idevice-1779181059493-0ud7jsuck</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Las principales herramientas que vamos a utilizar para el desarrollo de la actividad serán las <strong>Hojas de cálculo, Drive, Formularios, de Google, y Moodle Centros.</strong></p>
+<p style="text-align: justify;">La actividad tratará sobre de la <strong>búsqueda de financiación</strong> en diferentes entidades financieras según las necesidades expresadas en el problema a resolver para cada uno de los grupos, y la <strong>decisión </strong>sobre cada una de ellas, utilizando <strong>métodos objetivos</strong> de decisión.</p>
+<p style="text-align: justify;">Las <strong>Hojas de cálculo</strong> serán la herramienta básica para realizar los <strong>cálculos</strong> y elaborar los <strong>cuadros de amortización</strong> de la financiación ajena basada en préstamos de las diferentes alternativas.</p>
+<p style="text-align: justify;">Los <strong>Formularios</strong> serán necesarios para que cada uno de los grupos sea capaz de identificar, según los supuestos asignados, las <strong>necesidades de financiación</strong> que tiene su empresa y las variables que mejor se adapten a su realidad, de forma que la decisión y estudio sea consecuente con su realidad.</p>
+<p style="text-align: justify;">La nube de <strong>Drive</strong> nos permitirá trabajar en <strong>remoto</strong> y de manera <strong>síncrona</strong> a los miembros de cada grupo, estando integrado dentro de esta tanto la hoja de cálculo como los formularios.</p>
+<p style="text-align: justify;"><strong>Moodle</strong> Centros se utilizará como plataforma en la que se <strong>planteará</strong> el proyecto y servirá como plataforma de <strong>entrega</strong> y <strong>retroalimentación</strong> de la evaluación de la actividad.</p>
+<p style="text-align: justify;">La utilización de estas herramientas digitales se <strong>justifica</strong> debido a que en el propio currículo del título de Grado Superior en Administración y Finanzas, en el módulo de Gestión financiera de 2º curso, se hace referencia al uso de hojas de cálculo y aplicaciones informáticas para llevar a cabo estas gestiones, como criterios de evaluación, por lo que son imprescindibles para la adquisición de las competencias exigidas por el título en cuestión.</p>
+<p style="text-align: justify;">Todas las herramientas descritas pueden ser proporcionadas por el propio <strong>Centro</strong>, que cuenta con ordenadores portátiles a disposición del alumnado que no tenga y estando todas estas herramientas disponibles en él. Además, todo el alumnado también dispone de cuentas IdEA, con su correo electrónico correspondiente, que les da acceso a todas estas herramientas.</p>
+<p style="text-align: justify;">Para el desarrollo de esta actividad, que será desarrollada por alumnos con, al menos, de 18 años, se ha tenido en cuenta la superación del módulo de Ofimática y procesos de la información, por lo que cuentan con una base considerable a la hora de la utilización de hojas de cálculo, nubes y la plataforma de Moodle Centros.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779181059493-0ud7jsuck","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Las principales herramientas que vamos a utilizar para el desarrollo de la actividad serán las <strong>Hojas de cálculo, Drive, Formularios, de Google, y Moodle Centros.</strong></p>\n<p style=\"text-align: justify;\">La actividad tratará sobre de la <strong>búsqueda de financiación</strong> en diferentes entidades financieras según las necesidades expresadas en el problema a resolver para cada uno de los grupos, y la <strong>decisión </strong>sobre cada una de ellas, utilizando <strong>métodos objetivos</strong> de decisión.</p>\n<p style=\"text-align: justify;\">Las <strong>Hojas de cálculo</strong> serán la herramienta básica para realizar los <strong>cálculos</strong> y elaborar los <strong>cuadros de amortización</strong> de la financiación ajena basada en préstamos de las diferentes alternativas.</p>\n<p style=\"text-align: justify;\">Los <strong>Formularios</strong> serán necesarios para que cada uno de los grupos sea capaz de identificar, según los supuestos asignados, las <strong>necesidades de financiación</strong> que tiene su empresa y las variables que mejor se adapten a su realidad, de forma que la decisión y estudio sea consecuente con su realidad.</p>\n<p style=\"text-align: justify;\">La nube de <strong>Drive</strong> nos permitirá trabajar en <strong>remoto</strong> y de manera <strong>síncrona</strong> a los miembros de cada grupo, estando integrado dentro de esta tanto la hoja de cálculo como los formularios.</p>\n<p style=\"text-align: justify;\"><strong>Moodle</strong> Centros se utilizará como plataforma en la que se <strong>planteará</strong> el proyecto y servirá como plataforma de <strong>entrega</strong> y <strong>retroalimentación</strong> de la evaluación de la actividad.</p>\n<p style=\"text-align: justify;\">La utilización de estas herramientas digitales se <strong>justifica</strong> debido a que en el propio currículo del título de Grado Superior en Administración y Finanzas, en el módulo de Gestión financiera de 2º curso, se hace referencia al uso de hojas de cálculo y aplicaciones informáticas para llevar a cabo estas gestiones, como criterios de evaluación, por lo que son imprescindibles para la adquisición de las competencias exigidas por el título en cuestión.</p>\n<p style=\"text-align: justify;\">Todas las herramientas descritas pueden ser proporcionadas por el propio <strong>Centro</strong>, que cuenta con ordenadores portátiles a disposición del alumnado que no tenga y estando todas estas herramientas disponibles en él. Además, todo el alumnado también dispone de cuentas IdEA, con su correo electrónico correspondiente, que les da acceso a todas estas herramientas.</p>\n<p style=\"text-align: justify;\">Para el desarrollo de esta actividad, que será desarrollada por alumnos con, al menos, de 18 años, se ha tenido en cuenta la superación del módulo de Ofimática y procesos de la información, por lo que cuentan con una base considerable a la hora de la utilización de hojas de cálculo, nubes y la plataforma de Moodle Centros.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpe6eqpl-yx960yfq4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos, comienzo y apoyo.</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos, comienzo y apoyo.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Información clave.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Recursos, comienzo y apoyo.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpe6eqpl-yx960yfq4</odePageId>
+      <odeBlockId>block-1779182645059-x6n44m2yd</odeBlockId>
+      <blockName>ACCESO A RECURSOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpe6eqpl-yx960yfq4</odePageId>
+          <odeBlockId>block-1779182645059-x6n44m2yd</odeBlockId>
+          <odeIdeviceId>idevice-1779182645058-s5rak5ww5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.symbaloo.com/shared/AAAAAz-KdDQAA41_W3QThw==" title="">Herramientas de trabajo</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779182645058-s5rak5ww5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.symbaloo.com/shared/AAAAAz-KdDQAA41_W3QThw==\" title=\"\">Herramientas de trabajo</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpe6eqpl-yx960yfq4</odePageId>
+      <odeBlockId>block-1779182703274-acl4svh2g</odeBlockId>
+      <blockName>PRIMEROS PASOS Y APOYO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpe6eqpl-yx960yfq4</odePageId>
+          <odeBlockId>block-1779182703274-acl4svh2g</odeBlockId>
+          <odeIdeviceId>idevice-1779182703273-6fipdj0c5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://padlet.com/jcrigom922/mi-padlet-distinguido-e7nnwm1qftl0vofs" title="">Primeros pasos y apoyo</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779182703273-6fipdj0c5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://padlet.com/jcrigom922/mi-padlet-distinguido-e7nnwm1qftl0vofs\" title=\"\">Primeros pasos y apoyo</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpe6eqpl-yx960yfq4</odePageId>
+      <odeBlockId>block-1779183483300-7sbxzimdb</odeBlockId>
+      <blockName>PLANTILLAS DE TRABAJO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpe6eqpl-yx960yfq4</odePageId>
+          <odeBlockId>block-1779183483300-7sbxzimdb</odeBlockId>
+          <odeIdeviceId>idevice-1779183483300-29mc7b0ir</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfOKqtlJeWrqT5aQdvK4qSIwk7SLECHdQKM763Y2iDJOZUJGA/viewform?usp=sharing&ouid=114434049026793807996" title="">Formulario de necesidades</a></p>
+<p><a href="https://docs.google.com/document/d/19nuzUzqAzMvhN-wNg5mZox5QUJwL-fqm7PoZ4vr_ctc/edit?usp=sharing" title="">Informe de valoración</a></p>
+<p><a href="https://docs.google.com/spreadsheets/d/1tcTp18RF8qWAB4sWF4ps82bdnA5e0rwM/edit?usp=sharing&ouid=114434049026793807996&rtpof=true&sd=true" title="">Cuadros de amortización</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779183483300-29mc7b0ir","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfOKqtlJeWrqT5aQdvK4qSIwk7SLECHdQKM763Y2iDJOZUJGA/viewform?usp=sharing&ouid=114434049026793807996\" title=\"\">Formulario de necesidades</a></p>\n<p><a href=\"https://docs.google.com/document/d/19nuzUzqAzMvhN-wNg5mZox5QUJwL-fqm7PoZ4vr_ctc/edit?usp=sharing\" title=\"\">Informe de valoración</a></p>\n<p><a href=\"https://docs.google.com/spreadsheets/d/1tcTp18RF8qWAB4sWF4ps82bdnA5e0rwM/edit?usp=sharing&ouid=114434049026793807996&rtpof=true&sd=true\" title=\"\">Cuadros de amortización</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpe6eqpl-jt0b0niby</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal de actividades.</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal de actividades.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal de actividades.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpe6eqpl-jt0b0niby</odePageId>
+      <odeBlockId>block-1779183056248-x203k9dlh</odeBlockId>
+      <blockName>LÍNEA TEMPORAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpe6eqpl-jt0b0niby</odePageId>
+          <odeBlockId>block-1779183056248-x203k9dlh</odeBlockId>
+          <odeIdeviceId>idevice-1779183056247-e8x9kx836</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.mindmeister.com/app/map/3998634025?t=K0CjvNOMG7" title="">Línea temporal</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779183056247-e8x9kx836","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.mindmeister.com/app/map/3998634025?t=K0CjvNOMG7\" title=\"\">Línea temporal</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpe6eqpm-zzmyyekqb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica.</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía didáctica.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpe6eqpm-zzmyyekqb</odePageId>
+      <odeBlockId>block-1779183280617-9edu8tqk5</odeBlockId>
+      <blockName>TAREAS Y CRITERIOS DE EVALUACIÓN ASOCIADOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpe6eqpm-zzmyyekqb</odePageId>
+          <odeBlockId>block-1779183280617-9edu8tqk5</odeBlockId>
+          <odeIdeviceId>idevice-1779183280616-h7klr424b</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1agcukAYkwhZz5JqA3iaY4Gc2oNTf9--1/edit?usp=sharing&ouid=114434049026793807996&rtpof=true&sd=true" title="">Tareas y criterios de evaluación</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779183280616-h7klr424b","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1agcukAYkwhZz5JqA3iaY4Gc2oNTf9--1/edit?usp=sharing&ouid=114434049026793807996&rtpof=true&sd=true\" title=\"\">Tareas y criterios de evaluación</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpe6eqpm-f2xwu8nve</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación.</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpe6eqpm-f2xwu8nve</odePageId>
+      <odeBlockId>block-1779183404570-jbudz36yx</odeBlockId>
+      <blockName>CÓMO Y CON QUÉ SE EVALUARÁ</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpe6eqpm-f2xwu8nve</odePageId>
+          <odeBlockId>block-1779183404570-jbudz36yx</odeBlockId>
+          <odeIdeviceId>idevice-1779183404568-0wl5xbxh1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1ntMU4AugfAbzaPDxopy20CtR9RmUN3hUbweakgoz020/edit?usp=drive_link" title="">Instrumentos de evaluación</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779183404568-0wl5xbxh1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1ntMU4AugfAbzaPDxopy20CtR9RmUN3hUbweakgoz020/edit?usp=drive_link\" title=\"\">Instrumentos de evaluación</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
